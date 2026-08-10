@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SecureVault</string>
+    <string name="status_not_provisioned">No payload stored yet</string>
+    <string name="queue_zero">Unsynced events: 0</string>
+    <string name="btn_store">Store Payload</string>
+    <string name="btn_verify">Verify &amp; Decrypt</string>
+    <string name="btn_tamper">Simulate Tamper</string>
+    <string name="btn_sync">Sync Now</string>
+    <string name="event_log_header">Local Event Log</string>
+</resources>

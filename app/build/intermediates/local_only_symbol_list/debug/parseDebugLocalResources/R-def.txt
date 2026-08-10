@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+id btnStore
+id btnSync
+id btnTamper
+id btnVerify
+id logText
+id queueText
+id statusText
+layout activity_main
+string app_name
+string btn_store
+string btn_sync
+string btn_tamper
+string btn_verify
+string event_log_header
+string queue_zero
+string status_not_provisioned
+style Theme.SecureVault
