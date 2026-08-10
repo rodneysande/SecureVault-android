@@ -1,3 +1,6 @@
+https://www.linkedin.com/feed/update/urn:li:ugcPost:7492627153961000960/
+
+
 # SecureVault — Mobile Security Prototype
 
 A native Android (Kotlin) prototype exploring device-level content protection
